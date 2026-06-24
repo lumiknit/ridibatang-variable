@@ -1,8 +1,8 @@
 # RIDI Batang Variable
 
+<video src="preview.mov" /> 
+
 RIDIBatang (리디바탕) variable 폰트입니다.
-
-
 
 font forge 등의 change weight 한 결과를 마스터로 생성되었습니다.
 
