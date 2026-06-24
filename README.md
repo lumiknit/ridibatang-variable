@@ -1,6 +1,6 @@
 # RIDI Batang Variable
 
-<video src="preview.mov" /> 
+<video src="https://github.com/lumiknit/ridibatang-variable/raw/refs/heads/main/preview.mov"></video>
 
 RIDIBatang (리디바탕) variable 폰트입니다.
 
